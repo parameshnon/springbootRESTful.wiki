@@ -27,5 +27,19 @@ http://localhost:8001/customer/getCustomers
 
 {"1":{"id":1,"name":"First"},"2":{"id":2,"name":"Second"},"3":{"id":3,"name":"Third"}}
 
+Actuator
+
+Its used to health check for the above services
+
+Try the followings
+
+http://localhost:<port>/metrics
+
+http://localhost:<port>/env
+
+http://localhost:<port>/trace
+
+http://localhost:<port>/health
+http://localhost:<port>/beans
 
 
